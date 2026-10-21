@@ -12,15 +12,14 @@ The SAHA project brings together spatial transcriptomics, proteomics, histology,
 
 ## Key Repositories and Data
 
-** currently waiting for a manuscript acceptance for a full release, but want you can access today: ** 
-
 For project overviews, interactive figures, and publications, visit our site: [https://saha-project.org](https://saha-project.org). 
 
-All datasets are available through our website or directly via [Zenodo](https://zenodo.org/communities/saha-project)
+Data access, metadata tables, and documentation: [`saha-data-access`](https://github.com/saha-project/saha-data-access).
 
 Here are some of our primary repositories:
 
-- [`saha`](https://github.com/saha-project/saha) – manuscript figures, data loaders, and core workflows  
+- [`saha-2026-pub`](https://github.com/saha-project/saha-2026-pub) – code to reproduce the manuscript figures  
+- [`saha-data-access`](https://github.com/saha-project/saha-data-access) – data schemas, metadata, and access documentation  
 - [`saha-maxfuse`](https://github.com/saha-project/saha-maxfuse) – multimodal integration of CosMx and histology  
 - [`saha-scimap`](https://github.com/saha-project/saha-scimap) – spatial data analysis and visualization tools  
 
@@ -32,8 +31,6 @@ Our work is available as a preprint:
 
 > [The Spatial Atlas of Human Anatomy (SAHA)](https://www.biorxiv.org/content/10.1101/2025.06.16.658716v3)  
 > *bioRxiv*, 2025. In peer review.
-
-Stay tuned for updates when the manuscript is accepted.
 
 ## Get Involved
 
