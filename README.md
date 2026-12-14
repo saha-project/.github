@@ -14,7 +14,7 @@ The SAHA project brings together spatial transcriptomics, proteomics, histology,
 
 For project overviews, interactive figures, and publications, visit our site: [https://saha-project.org](https://saha-project.org). 
 
-All datasets are available through our website or directly via [Zenodo](https://zenodo.org/communities/saha-project)
+Datasets are available on request through our [website](https://saha-project.org/#data); public download through the AWS Open Data Program and the [SAHA Zenodo community](https://zenodo.org/communities/saha) opens at publication
 
 Here are some of our primary repositories:
 
@@ -42,7 +42,7 @@ File issues or pull requests in relevant repositories
 
 ## License
 
-Code in SAHA repositories is generally licensed under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0), and data under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Check individual repositories for specifics.
+Code in SAHA repositories is generally licensed under the [MIT License](https://opensource.org/license/mit), and data under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Check individual repositories for specifics.
 
 ---
 *Maintained by the SAHA Consortium.*
